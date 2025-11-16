@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apollo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased text-gray-800 bg-white">
+
+<header class="border-b">
+  <div class="max-w-6xl mx-auto px-6 md:px-8">
+
+    <nav class="flex items-center justify-between h-20">
+      <div class="flex items-center gap-3">
+        <img src="logo/logo.svg fill.png" class="h-8 w-auto" />
+      </div>
+
+      <div class="hidden md:flex items-center gap-8">
+        <ul class="flex items-center gap-6 text-sm text-gray-700">
+          <li><a href="#" class="hover:text-blue-600">Home</a></li>
+          <li><a href="#features" class="hover:text-blue-600">Features</a></li>
+        </ul>
+
+        <div class="flex items-center gap-4">
+          <button class="px-4 py-2 rounded-md border border-gray-300 text-sm">Sign in</button>
+          <button class="px-4 py-2 rounded-md bg-blue-600 text-white text-sm">Sign up</button>
+        </div>
+      </div>
+
+      <button id="hamburger" class="md:hidden p-2 text-2xl">☰</button>
+    </nav>
+  </div>
+
+    <div id="mobileMenu" class="md:hidden hidden border-t bg-white">
+      <div class="px-6 pt-4 pb-6">
+        <a class="block py-2" href="#">Home</a>
+        <a class="block py-2" href="#features">Features</a>
+        <a class="block py-2" href="#">How it works</a>
+        <div class="flex gap-3 mt-3">
+          <button class="flex-1 py-2 rounded border">Sign in</button>
+          <button class="flex-1 py-2 rounded bg-blue-600 text-white">Sign up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="max-w-6xl mx-auto px-6 md:px-8 py-12 md:py-20">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="order-2 md:order-1 text-center md:text-left">
+          <h1 class="text-2xl md:text-4xl font-extrabold text-blue-700 leading-tight uppercase tracking-tight">
+           Learn, Build, &amp; Showcase<br class="hidden md:block"> All In One Platform
+          </h1>
+            <p class="mt-6 text-gray-600 text-sm md:text-base max-w-xl mx-auto md:mx-0">
+             APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS,
+             Project Management, and Portfolio in a seamless ecosystem. Learn new skills, collaborate
+             on real projects, and showcase your achievements all within one integrated platform.
+            </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 sm:items-center justify-center md:justify-start">
+        <a href="#" class="inline-block px-5 py-3 bg-blue-600 text-white rounded-md shadow-md text-sm text-center">
+         Get Started for Free
+        </a>
+         <a href="#features" class="inline-block px-5 py-3 border rounded-md text-sm text-center">
+          Explore Features
+        </a>
+      </div>
+        </div>
+        <div class="order-1 md:order-2 flex justify-center md:justify-end">
+          <img src="image/Banner Image.png" class="w-56 md:w-96 object-contain" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="bg-[#f2eaff] py-12 md:py-20">
+      <div class="max-w-6xl mx-auto px-6 md:px-8 text-center">
+        <h2 class="text-xl md:text-2xl font-semibold">What You’ll Get With Apollo</h2>
+        <p class="text-sm text-gray-600 mt-2 mb-8 md:mb-12">A powerful ecosystem designed to help you learn faster, build smarter, and showcase better.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-xl p-6 shadow-[0_10px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_14px_30px_rgba(0,0,0,0.08)] transition-shadow">
+            <div class="w-12 h-12 rounded-lg bg-[#ebf5ff] flex items-center justify-center mx-auto mb-4">
+             <img src="logo/Icon LMS.png" class="w-7 h-7" />
+            </div>
+            <h3 class="font-semibold text-sm text-center mb-2">Learning Management System</h3>
+            <p class="text-xs text-gray-600 text-center">Master programming skills with structured modules, interactive lessons, quizzes, and coding challenges. Learn by doing, track your progress, and stay on the path to becoming job ready</p>
+          </article>
+
+          <article class="bg-white rounded-xl p-6 shadow-[0_10px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_14px_30px_rgba(0,0,0,0.08)] transition-shadow">
+            <div class="w-12 h-12 rounded-lg bg-[#e8fff5] flex items-center justify-center mx-auto mb-4">
+              <img src="logo/Icon PM.png" class="w-7 h-7" />
+            </div>
+            <h3 class="font-semibold text-sm text-center mb-2">Project Management</h3>
+            <p class="text-xs text-gray-600 text-center">Turn your knowledge into real experience. Collaborate with teammates, manage tasks, and track progress just like working on real world projects</p>
+          </article>
+
+          <article class="bg-white rounded-xl p-6 shadow-[0_10px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_14px_30px_rgba(0,0,0,0.08)] transition-shadow">
+            <div class="w-12 h-12 rounded-lg bg-[#fff0f0] flex items-center justify-center mx-auto mb-4">
+              <img src="logo/Icon Port.png" class="w-7 h-7" />
+            </div>
+            <h3 class="font-semibold text-sm text-center mb-2">Portfolio Management</h3>
+            <p class="text-xs text-gray-600 text-center">Showcase your best work in one place. Every project you build in Apollo can be instantly added to your portfolio to share with recruiters, peers, and the world.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 md:px-8 py-12">
+      <div class="bg-[#eaf4ff] rounded-2xl p-8 md:p-12 text-center shadow-sm">
+        <img src="logo/Icon LMS (1).png" class="h-10 mx-auto mb-4" />
+        <h3 class="font-semibold text-xl mb-2">Ready to Launch Your Journey?</h3>
+        <p class="text-base text-gray-600 mb-6 text-center max-w-xl mx-auto">
+         Join Apollo today and experience the all-in-one ecosystem to learn 
+         programming, build real projects, and showcase your portfolio.
+        </p>
+        <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md shadow">Get Started Free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#0f1724] text-gray-300 mt-12">
+    <div class="max-w-6xl mx-auto px-6 md:px-8 py-12 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <img src="logo/logo.svg fill.png" class="h-6" />
+          <span class="font-semibold text-white"></span>
+        </div>
+        <p class="text-sm text-gray-400"> 
+        <span class="whitespace-nowrap">Advanced Programming and Online Learning Laboratory</span>
+        </p>
+        <div class="mt-4 text-sm text-gray-400 space-y-1">
+          <p class="flex items-center gap-2"><img src="logo/Vector (2).png" class="h-4" /> +62 1234 5678 9101</p>
+          <p class="flex items-center gap-2"><img src="logo/SVG.png" class="h-4" /> apollo@apollo.com</p>
+          <p class="flex items-center gap-2"><img src="logo/SVG (1).png" class="h-4" /> Kampus 4 Universitas Ahmad Dahlan</p>
+        </div>
+      </div>
+
+      <div class="md:ml-40">
+        <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+        <ul class="text-sm space-y-2 text-gray-400">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#features" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">How it works</a></li>
+        </ul>
+      </div>
+
+      <div class="md:ml-40">
+        <h4 class="text-white font-semibold mb-3">Resources</h4>
+        <ul class="text-sm space-y-2 text-gray-400">
+          <li><a href="#" class="hover:text-white">Support</a></li>
+          <li><a href="#" class="hover:text-white">Privacy policy</a></li>
+          <li><a href="#" class="hover:text-white">Terms of use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 py-6">
+      <p class="text-center text-xs text-gray-500">©2025 APOLLO — All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    document.addEventListener('click', (e) => {
+      const isClickInside = hamburger.contains(e.target) || mobileMenu.contains(e.target);
+      if (!isClickInside && window.getComputedStyle(mobileMenu).display !== 'none') {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+</html>
